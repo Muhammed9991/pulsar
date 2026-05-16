@@ -1,0 +1,11 @@
+[package]
+name = "pulsar"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.52.1", features = ["rt-multi-thread", "net", "time", "signal", "macros", "io-util", "sync"] }
+tokio-util = "0.7.18"
+thiserror = "2.0.18"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
